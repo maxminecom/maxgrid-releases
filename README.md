@@ -8,7 +8,7 @@ This repository keeps the **official release files** of MaxGrid for every versio
 
 [Releases](../../releases) 페이지에서 버전을 고르고 `Assets`에서 받아요.
 
-- `maxgrid-<버전>-all.zip`: 모든 패키지와 체크섬을 한 번에
+- `maxgrid-<버전>-all.zip`: 모든 패키지, 서버 연동 샘플(`samples/`), 체크섬을 한 번에
 - `maxgrid-*.tgz`, `@maxgrid` 패키지별 파일: `npm i ./파일.tgz`로 설치
 - `SHA256SUMS`: 받은 파일 확인용
 
